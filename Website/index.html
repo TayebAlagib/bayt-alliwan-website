@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Bayt Al-Liwan Contracting Company</title>
+  <meta name="description" content="Bayt Al-Liwan Contracting Company — general contracting, fit-out, MEP and infrastructure delivered with precision." />
+  <meta name="theme-color" content="#061a20" />
+  <link rel="icon" type="image/png" href="assets/mark.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Liquid-glass refraction filter (used by Chromium browsers as an enhancement) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <filter id="lg-refract" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.008 0.012" numOctaves="2" seed="7" result="noise" />
+      <feGaussianBlur in="noise" stdDeviation="2" result="soft" />
+      <feDisplacementMap in="SourceGraphic" in2="soft" scale="38" xChannelSelector="R" yChannelSelector="G" />
+    </filter>
+  </svg>
+
+  <!-- Ambient background -->
+  <div class="ambient" aria-hidden="true">
+    <span class="blob b1"></span>
+    <span class="blob b2"></span>
+    <span class="blob b3"></span>
+    <span class="blob b4"></span>
+    <div class="grid"></div>
+    <div class="grain"></div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="nav-wrap">
+    <nav class="nav glass glass--pill" aria-label="Primary">
+      <a href="#top" class="brand" aria-label="Bayt Al-Liwan home">
+        <img src="assets/mark.png" alt="" width="34" height="30" />
+        <span class="brand-text">
+          <strong data-i18n="brand">Bayt Al-Liwan</strong>
+          <small data-i18n="brandSub">Contracting Co.</small>
+        </span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#services" data-i18n="navServices">Services</a></li>
+        <li><a href="#projects" data-i18n="navProjects">Projects</a></li>
+        <li><a href="#about" data-i18n="navAbout">About</a></li>
+        <li><a href="#process" data-i18n="navProcess">Process</a></li>
+        <li><a href="#contact" data-i18n="navContact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="icon-btn glass glass--chip" id="lang-toggle" aria-label="Switch language">
+          <span data-i18n="langBtn">ع</span>
+        </button>
+        <button class="icon-btn glass glass--chip" id="theme-toggle" aria-label="Toggle light and dark theme">
+          <svg class="i-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg>
+          <svg class="i-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg>
+        </button>
+        <a href="#contact" class="btn btn--primary btn--sm hide-sm" data-i18n="ctaQuote">Get a quote</a>
+        <button class="icon-btn glass glass--chip menu-btn" id="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+          <span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <span class="eyebrow glass glass--chip"><i class="dot"></i><span data-i18n="heroEyebrow">General Contracting · Design &amp; Build</span></span>
+          <h1>
+            <span data-i18n="heroTitle1">Building spaces</span><br />
+            <span class="grad" data-i18n="heroTitle2">that endure.</span>
+          </h1>
+          <p class="lead" data-i18n="heroLead">From foundations to finishing touches, Bayt Al-Liwan delivers residential, commercial and infrastructure projects with precision, safety and craftsmanship you can see.</p>
+          <div class="hero-cta">
+            <a href="#contact" class="btn btn--primary btn--lg">
+              <span data-i18n="ctaStart">Start your project</span>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flip-rtl"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a href="#projects" class="btn btn--glass btn--lg glass" data-i18n="ctaWork">View our work</a>
+          </div>
+          <ul class="hero-trust">
+            <li><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span data-i18n="trust1">Licensed &amp; insured</span></li>
+            <li><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span data-i18n="trust2">On-time delivery</span></li>
+            <li><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span data-i18n="trust3">HSE-first sites</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-visual reveal" style="--d:.15s">
+          <div class="orb-stage">
+            <div class="lens glass glass--refract" data-tilt>
+              <span class="lens-shine"></span>
+            </div>
+            <div class="float-card glass fc-1" data-tilt>
+              <span class="fc-icon">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6"/></svg>
+              </span>
+              <div>
+                <strong><span class="count" data-to="120">0</span>+</strong>
+                <small data-i18n="statProjects">Projects delivered</small>
+              </div>
+            </div>
+            <div class="float-card glass fc-2" data-tilt>
+              <span class="fc-icon green">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg>
+              </span>
+              <div>
+                <strong><span class="count" data-to="0">0</span> <span data-i18n="statLti">LTI</span></strong>
+                <small data-i18n="statSafety">Lost-time incidents</small>
+              </div>
+            </div>
+            <div class="float-card glass fc-3" data-tilt>
+              <div class="progress-ring" style="--p:86">
+                <svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="18"/><circle cx="22" cy="22" r="18" class="bar"/></svg>
+                <span>86%</span>
+              </div>
+              <div>
+                <strong data-i18n="fcLive">Tower B — Live</strong>
+                <small data-i18n="fcLiveSub">Structure &amp; MEP on schedule</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#services" class="scroll-cue" aria-label="Scroll to services"><span></span></a>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span data-i18n="mq1">General Construction</span><i></i>
+        <span data-i18n="mq2">Interior Fit-Out</span><i></i>
+        <span data-i18n="mq3">MEP Works</span><i></i>
+        <span data-i18n="mq4">Civil &amp; Infrastructure</span><i></i>
+        <span data-i18n="mq5">Renovation</span><i></i>
+        <span data-i18n="mq6">Project Management</span><i></i>
+        <span data-i18n="mq1">General Construction</span><i></i>
+        <span data-i18n="mq2">Interior Fit-Out</span><i></i>
+        <span data-i18n="mq3">MEP Works</span><i></i>
+        <span data-i18n="mq4">Civil &amp; Infrastructure</span><i></i>
+        <span data-i18n="mq5">Renovation</span><i></i>
+        <span data-i18n="mq6">Project Management</span><i></i>
+      </div>
+    </div>
+
+    <!-- SERVICES -->
+    <section class="section" id="services">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="kicker" data-i18n="svcKicker">What we do</span>
+          <h2 data-i18n="svcTitle">One partner, every phase of the build.</h2>
+          <p data-i18n="svcLead">Integrated teams for design coordination, construction and handover — so your project moves faster with fewer hand-offs.</p>
+        </header>
+
+        <div class="bento">
+          <article class="card glass reveal b-wide" data-tilt>
+            <div class="card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 21h20M4 21V10l8-6 8 6v11"/><path d="M9 21v-7h6v7M9 10h.01M15 10h.01"/></svg>
+            </div>
+            <h3 data-i18n="s1t">General Construction</h3>
+            <p data-i18n="s1d">Villas, residential towers, commercial and industrial buildings — structure, envelope and finishes delivered turnkey.</p>
+            <div class="chips">
+              <span data-i18n="s1c1">Concrete &amp; steel</span><span data-i18n="s1c2">Turnkey</span><span data-i18n="s1c3">Design &amp; build</span>
+            </div>
+          </article>
+          <article class="card glass reveal" data-tilt style="--d:.05s">
+            <div class="card-icon green">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V9a5 5 0 0 1 5-5h6a5 5 0 0 1 5 5v11"/><path d="M4 14h16M9 20v-6M15 20v-6"/></svg>
+            </div>
+            <h3 data-i18n="s2t">Interior Fit-Out</h3>
+            <p data-i18n="s2d">Offices, retail and hospitality interiors with joinery, ceilings, flooring and bespoke finishes.</p>
+          </article>
+          <article class="card glass reveal" data-tilt style="--d:.1s">
+            <div class="card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></svg>
+            </div>
+            <h3 data-i18n="s3t">MEP Works</h3>
+            <p data-i18n="s3d">Mechanical, electrical and plumbing systems — HVAC, power, lighting, fire-fighting and drainage.</p>
+          </article>
+          <article class="card glass reveal" data-tilt style="--d:.05s">
+            <div class="card-icon green">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17h18M5 17V9M19 17V9M3 9h18M8 9l4-5 4 5M12 17V9"/></svg>
+            </div>
+            <h3 data-i18n="s4t">Civil &amp; Infrastructure</h3>
+            <p data-i18n="s4d">Earthworks, roads, utilities, site development and external works.</p>
+          </article>
+          <article class="card glass reveal" data-tilt style="--d:.1s">
+            <div class="card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m14.7 6.3 3 3M4 20l4.5-1 10.3-10.3a2.1 2.1 0 0 0-3-3L5.5 16 4 20Z"/></svg>
+            </div>
+            <h3 data-i18n="s5t">Renovation &amp; Restoration</h3>
+            <p data-i18n="s5d">Upgrades, extensions and structural rehabilitation that breathe new life into existing buildings.</p>
+          </article>
+          <article class="card glass reveal b-tall" data-tilt style="--d:.15s">
+            <div class="card-icon green">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="3"/><path d="M3 9h18M8 2v4M16 2v4M7 13h4M7 17h7"/></svg>
+            </div>
+            <h3 data-i18n="s6t">Project Management</h3>
+            <p data-i18n="s6d">Planning, cost control, procurement and quality assurance with transparent weekly reporting.</p>
+            <ul class="mini-gantt" aria-hidden="true">
+              <li style="--s:0;--w:38%"><span data-i18n="g1">Design</span></li>
+              <li style="--s:22%;--w:44%"><span data-i18n="g2">Structure</span></li>
+              <li style="--s:48%;--w:36%"><span data-i18n="g3">MEP</span></li>
+              <li style="--s:66%;--w:34%"><span data-i18n="g4">Handover</span></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <div class="container">
+        <header class="section-head row reveal">
+          <div>
+            <span class="kicker" data-i18n="prjKicker">Selected work</span>
+            <h2 data-i18n="prjTitle">Projects we're proud of.</h2>
+          </div>
+          <div class="segmented glass glass--pill" role="tablist" aria-label="Filter projects">
+            <span class="seg-thumb" aria-hidden="true"></span>
+            <button role="tab" aria-selected="true" data-filter="all" data-i18n="fAll">All</button>
+            <button role="tab" aria-selected="false" data-filter="res" data-i18n="fRes">Residential</button>
+            <button role="tab" aria-selected="false" data-filter="com" data-i18n="fCom">Commercial</button>
+            <button role="tab" aria-selected="false" data-filter="inf" data-i18n="fInf">Infrastructure</button>
+          </div>
+        </header>
+
+        <!-- Replace each .art with <img src="assets/projects/xxx.jpg" alt="..."> when real photos are available -->
+        <div class="projects">
+          <article class="project glass reveal" data-cat="res" data-tilt>
+            <div class="art" data-seed="3" data-hue="teal"></div>
+            <div class="project-meta glass glass--chip">
+              <span class="tag" data-i18n="fRes">Residential</span>
+              <h3 data-i18n="p1t">Al-Liwan Residences</h3>
+              <p data-i18n="p1d">G+12 residential tower · 96 units</p>
+            </div>
+          </article>
+          <article class="project glass reveal" data-cat="com" data-tilt style="--d:.05s">
+            <div class="art" data-seed="11" data-hue="green"></div>
+            <div class="project-meta glass glass--chip">
+              <span class="tag" data-i18n="fCom">Commercial</span>
+              <h3 data-i18n="p2t">Corporate HQ Fit-Out</h3>
+              <p data-i18n="p2d">4,800 m² office interiors</p>
+            </div>
+          </article>
+          <article class="project glass reveal" data-cat="inf" data-tilt style="--d:.1s">
+            <div class="art" data-seed="27" data-hue="mix"></div>
+            <div class="project-meta glass glass--chip">
+              <span class="tag" data-i18n="fInf">Infrastructure</span>
+              <h3 data-i18n="p3t">District Roads &amp; Utilities</h3>
+              <p data-i18n="p3d">6.5 km roads, storm &amp; sewer networks</p>
+            </div>
+          </article>
+          <article class="project glass reveal" data-cat="res" data-tilt>
+            <div class="art" data-seed="42" data-hue="green"></div>
+            <div class="project-meta glass glass--chip">
+              <span class="tag" data-i18n="fRes">Residential</span>
+              <h3 data-i18n="p4t">Private Villa Compound</h3>
+              <p data-i18n="p4d">18 villas · landscaping &amp; amenities</p>
+            </div>
+          </article>
+          <article class="project glass reveal" data-cat="com" data-tilt style="--d:.05s">
+            <div class="art" data-seed="58" data-hue="teal"></div>
+            <div class="project-meta glass glass--chip">
+              <span class="tag" data-i18n="fCom">Commercial</span>
+              <h3 data-i18n="p5t">Retail Boulevard</h3>
+              <p data-i18n="p5d">Mixed-use podium · 32 outlets</p>
+            </div>
+          </article>
+          <article class="project glass reveal" data-cat="inf" data-tilt style="--d:.1s">
+            <div class="art" data-seed="77" data-hue="mix"></div>
+            <div class="project-meta glass glass--chip">
+              <span class="tag" data-i18n="fInf">Infrastructure</span>
+              <h3 data-i18n="p6t">Logistics Yard &amp; Warehouses</h3>
+              <p data-i18n="p6d">Steel structures · 22,000 m²</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div class="about-copy reveal">
+          <span class="kicker" data-i18n="abKicker">About us</span>
+          <h2 data-i18n="abTitle">A house built on trust — <span class="grad">Bayt Al-Liwan.</span></h2>
+          <p data-i18n="abP1">Our name means “the house of the Liwan” — the open, welcoming hall at the heart of traditional architecture. It reflects how we work: openly, with our clients at the centre of every decision.</p>
+          <p data-i18n="abP2">We combine experienced site leadership with modern construction technology to deliver projects that are safe, on budget and built to last.</p>
+          <div class="values">
+            <div class="value glass glass--chip"><b data-i18n="v1t">Quality</b><span data-i18n="v1d">Inspected at every stage</span></div>
+            <div class="value glass glass--chip"><b data-i18n="v2t">Safety</b><span data-i18n="v2d">Zero-harm culture</span></div>
+            <div class="value glass glass--chip"><b data-i18n="v3t">Integrity</b><span data-i18n="v3d">Clear, honest pricing</span></div>
+          </div>
+        </div>
+        <div class="stats reveal" style="--d:.1s">
+          <div class="stat glass" data-tilt><strong><span class="count" data-to="15">0</span>+</strong><span data-i18n="st1">Years of experience</span></div>
+          <div class="stat glass" data-tilt><strong><span class="count" data-to="120">0</span>+</strong><span data-i18n="st2">Projects completed</span></div>
+          <div class="stat glass" data-tilt><strong><span class="count" data-to="350">0</span>+</strong><span data-i18n="st3">Skilled workforce</span></div>
+          <div class="stat glass" data-tilt><strong><span class="count" data-to="98">0</span>%</strong><span data-i18n="st4">Repeat &amp; referred clients</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="section" id="process">
+      <div class="container">
+        <header class="section-head center reveal">
+          <span class="kicker" data-i18n="prKicker">How we work</span>
+          <h2 data-i18n="prTitle">A clear path from idea to handover.</h2>
+        </header>
+        <ol class="steps">
+          <li class="step glass reveal" data-tilt><span class="num">01</span><h3 data-i18n="pr1t">Consult</h3><p data-i18n="pr1d">We study your site, brief and budget, and advise on the best route to build.</p></li>
+          <li class="step glass reveal" data-tilt style="--d:.08s"><span class="num">02</span><h3 data-i18n="pr2t">Plan &amp; Price</h3><p data-i18n="pr2d">Detailed BOQ, schedule and method statements — transparent and fixed.</p></li>
+          <li class="step glass reveal" data-tilt style="--d:.16s"><span class="num">03</span><h3 data-i18n="pr3t">Build</h3><p data-i18n="pr3d">Disciplined execution with daily supervision, QA/QC and weekly reports.</p></li>
+          <li class="step glass reveal" data-tilt style="--d:.24s"><span class="num">04</span><h3 data-i18n="pr4t">Handover</h3><p data-i18n="pr4d">Testing, commissioning, snag-free delivery and after-sales support.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact glass glass--xl reveal">
+          <div class="contact-copy">
+            <span class="kicker" data-i18n="ctKicker">Let's build together</span>
+            <h2 data-i18n="ctTitle">Tell us about your project.</h2>
+            <p data-i18n="ctLead">Share a few details and our team will get back to you within one business day with next steps.</p>
+            <ul class="contact-list">
+              <li>
+                <span class="ci glass glass--chip"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg></span>
+                <a href="mailto:info@bliwan.com">info@bliwan.com</a>
+              </li>
+              <li>
+                <span class="ci glass glass--chip"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span>
+                <a href="tel:+000000000" dir="ltr">+000 0000 0000</a>
+              </li>
+              <li>
+                <span class="ci glass glass--chip"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+                <span data-i18n="ctAddr">Head Office — City, Country</span>
+              </li>
+            </ul>
+          </div>
+
+          <form class="form" id="contact-form" novalidate>
+            <div class="field">
+              <input id="f-name" name="name" required placeholder=" " autocomplete="name" />
+              <label for="f-name" data-i18n="fmName">Full name</label>
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <input id="f-email" name="email" type="email" required placeholder=" " autocomplete="email" />
+                <label for="f-email" data-i18n="fmEmail">Email</label>
+              </div>
+              <div class="field">
+                <input id="f-phone" name="phone" type="tel" placeholder=" " autocomplete="tel" />
+                <label for="f-phone" data-i18n="fmPhone">Phone</label>
+              </div>
+            </div>
+            <div class="field">
+              <select id="f-type" name="type">
+                <option value="General Construction" data-i18n="s1t">General Construction</option>
+                <option value="Interior Fit-Out" data-i18n="s2t">Interior Fit-Out</option>
+                <option value="MEP Works" data-i18n="s3t">MEP Works</option>
+                <option value="Civil & Infrastructure" data-i18n="s4t">Civil &amp; Infrastructure</option>
+                <option value="Renovation" data-i18n="s5t">Renovation &amp; Restoration</option>
+                <option value="Other" data-i18n="fmOther">Other</option>
+              </select>
+              <label for="f-type" class="static" data-i18n="fmType">Project type</label>
+            </div>
+            <div class="field">
+              <textarea id="f-msg" name="message" rows="4" required placeholder=" "></textarea>
+              <label for="f-msg" data-i18n="fmMsg">Project details</label>
+            </div>
+            <button type="submit" class="btn btn--primary btn--lg btn--block">
+              <span data-i18n="fmSend">Send request</span>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flip-rtl"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </button>
+            <p class="form-note" id="form-note" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner glass glass--pill">
+      <a href="#top" class="brand">
+        <img src="assets/mark.png" alt="" width="30" height="26" />
+        <span class="brand-text"><strong data-i18n="brand">Bayt Al-Liwan</strong><small data-i18n="brandSubFull">Contracting Company</small></span>
+      </a>
+      <p class="copy">© <span id="year"></span> <span data-i18n="rights">Bayt Al-Liwan Contracting Company. All rights reserved.</span></p>
+      <a href="#top" class="icon-btn glass glass--chip" aria-label="Back to top">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+      </a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

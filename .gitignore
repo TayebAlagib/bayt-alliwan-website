@@ -1,0 +1,9 @@
+# Never commit secrets / account recovery files
+*backup_codes*
+*.txt
+.env*
+
+# Local tooling
+.claude/settings.local.json
+Thumbs.db
+desktop.ini
