@@ -76,7 +76,7 @@
   const savedTheme = store.get("bl-theme") || "light"; // warm sand is the default look
   const setTheme = th => {
     root.dataset.theme = th;
-    $('meta[name="theme-color"]').content = th === "dark" ? "#17110c" : "#f1e7d8";
+    $('meta[name="theme-color"]').content = th === "dark" ? "#24282d" : "#eceff1";
     store.set("bl-theme", th);
   };
   setTheme(savedTheme);
@@ -181,9 +181,9 @@
 
   /* ---------- Generated project art (placeholder until real photos) ---------- */
   const palettes = {
-    teal:  ["#0d4b52", "#17808c", "#3fb0b8", "#d7efee"],
-    green: ["#5a2a16", "#b05a35", "#e39064", "#f8e2cf"], // terracotta
-    mix:   ["#3a2618", "#17808c", "#c4673f", "#f4e6d4"],
+    teal:  ["#2a3a42", "#0097a7", "#26c0cf", "#d4f1f4"],
+    green: ["#2f3d24", "#4e8a1d", "#6bb32e", "#e3f3d4"],
+    mix:   ["#3d434a", "#0097a7", "#6bb32e", "#e6ecef"],
   };
   function rng(seed) { return () => ((seed = (seed * 16807) % 2147483647) - 1) / 2147483646; }
   function art(el) {
