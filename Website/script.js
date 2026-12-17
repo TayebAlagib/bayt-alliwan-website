@@ -73,10 +73,10 @@
   $("#lang-toggle").addEventListener("click", () => applyLang(lang === "ar" ? "en" : "ar"));
 
   /* ---------- Theme ---------- */
-  const savedTheme = store.get("bl-theme") || (matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
+  const savedTheme = store.get("bl-theme") || "light"; // warm sand is the default look
   const setTheme = th => {
     root.dataset.theme = th;
-    $('meta[name="theme-color"]').content = th === "dark" ? "#04161b" : "#eaf3f2";
+    $('meta[name="theme-color"]').content = th === "dark" ? "#17110c" : "#f1e7d8";
     store.set("bl-theme", th);
   };
   setTheme(savedTheme);
@@ -181,9 +181,9 @@
 
   /* ---------- Generated project art (placeholder until real photos) ---------- */
   const palettes = {
-    teal:  ["#0a3d4a", "#1088a1", "#2fc1d8", "#bfeff5"],
-    green: ["#173a1c", "#4f8a26", "#9bd35c", "#e3f6cc"],
-    mix:   ["#08303a", "#1088a1", "#71ac38", "#d9f3e6"],
+    teal:  ["#0d4b52", "#17808c", "#3fb0b8", "#d7efee"],
+    green: ["#5a2a16", "#b05a35", "#e39064", "#f8e2cf"], // terracotta
+    mix:   ["#3a2618", "#17808c", "#c4673f", "#f4e6d4"],
   };
   function rng(seed) { return () => ((seed = (seed * 16807) % 2147483647) - 1) / 2147483646; }
   function art(el) {
