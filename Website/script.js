@@ -158,62 +158,6 @@
     }
   }
 
-  /* ---------- Generated sector illustrations ---------- */
-  const palettes = {
-    teal:  ["#2a3a42", "#0097a7", "#26c0cf", "#d4f1f4"],
-    green: ["#2f3d24", "#4e8a1d", "#6bb32e", "#e3f3d4"],
-    mix:   ["#3d434a", "#0097a7", "#6bb32e", "#e6ecef"],
-  };
-  function rng(seed) { return () => ((seed = (seed * 16807) % 2147483647) - 1) / 2147483646; }
-  function art(el) {
-    const cat = el.closest(".project").dataset.cat;
-    const [c0, c1, c2, c3] = palettes[el.dataset.hue] || palettes.teal;
-    const r = rng(+el.dataset.seed || 1);
-    const W = 400, H = 500, id = "a" + el.dataset.seed;
-    let s = `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
-      <defs>
-        <linearGradient id="${id}s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${c0}"/><stop offset=".65" stop-color="${c1}"/><stop offset="1" stop-color="${c2}"/></linearGradient>
-        <linearGradient id="${id}b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${c3}" stop-opacity=".95"/><stop offset="1" stop-color="${c2}" stop-opacity=".55"/></linearGradient>
-        <radialGradient id="${id}g" cx=".72" cy=".3" r=".5"><stop offset="0" stop-color="${c3}" stop-opacity=".9"/><stop offset="1" stop-color="${c3}" stop-opacity="0"/></radialGradient>
-      </defs>
-      <rect width="${W}" height="${H}" fill="url(#${id}s)"/>
-      <rect width="${W}" height="${H}" fill="url(#${id}g)"/>`;
-    // blueprint grid
-    for (let x = 0; x <= W; x += 25) s += `<line x1="${x}" y1="0" x2="${x}" y2="${H}" stroke="#fff" stroke-opacity=".05"/>`;
-    for (let y = 0; y <= H; y += 25) s += `<line x1="0" y1="${y}" x2="${W}" y2="${y}" stroke="#fff" stroke-opacity=".05"/>`;
-    const ground = H * .78;
-    if (cat === "inf") {
-      // bridge / road perspective
-      s += `<path d="M0 ${ground} Q ${W / 2} ${ground - 150} ${W} ${ground}" fill="none" stroke="url(#${id}b)" stroke-width="10"/>`;
-      for (let i = 1; i < 10; i++) {
-        const x = (W / 10) * i, t = i / 10, y = (1 - t) * (1 - t) * ground + 2 * (1 - t) * t * (ground - 150) + t * t * ground;
-        s += `<line x1="${x}" y1="${y}" x2="${x}" y2="${ground + 60}" stroke="${c3}" stroke-opacity=".55" stroke-width="3"/>`;
-      }
-      s += `<polygon points="${W * .42},${H} ${W * .49},${ground + 10} ${W * .51},${ground + 10} ${W * .58},${H}" fill="${c3}" opacity=".25"/>`;
-      for (let i = 0; i < 4; i++) { const y = ground + 20 + i * 18; s += `<rect x="${W / 2 - 1.5}" y="${y}" width="3" height="${8 + i * 2}" fill="#fff" opacity=".7"/>`; }
-      for (let i = 0; i < 6; i++) { const tx = W * (.08 + i * .17), tr = 12; s += `<circle cx="${tx}" cy="${ground - 12}" r="${tr}" fill="${c3}" opacity=".5"/>`; }
-    } else {
-      // skyline
-      const n = cat === "res" ? 6 : 5;
-      let x = -10;
-      for (let i = 0; i < n; i++) {
-        const w = cat === "res" ? 50 + r() * 40 : 70 + r() * 60;
-        const h = cat === "res" ? 160 + r() * 220 : 90 + r() * 170;
-        const y = ground - h, op = (.35 + r() * .5).toFixed(2);
-        s += `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="url(#${id}b)" opacity="${op}" rx="2"/>`;
-        for (let wy = y + 14; wy < ground - 12; wy += 16)
-          for (let wx = x + 8; wx < x + w - 10; wx += 13)
-            if (r() > .35) s += `<rect x="${wx}" y="${wy}" width="6" height="8" fill="#fff" opacity="${(.15 + r() * .6).toFixed(2)}"/>`;
-        x += w + 4 + r() * 14;
-      }
-      // trees along the ground line (landscaping, not construction)
-      for (let i = 0; i < 7; i++) { const tx = W * (.06 + i * .15) + r() * 18, tr = 10 + r() * 9; s += `<line x1="${tx}" y1="${ground}" x2="${tx}" y2="${ground - tr * 1.6}" stroke="${c3}" stroke-opacity=".7" stroke-width="2"/><circle cx="${tx}" cy="${ground - tr * 1.9}" r="${tr}" fill="${c3}" opacity=".55"/>`; }
-    }
-    s += `<rect y="${ground}" width="${W}" height="${H - ground}" fill="${c0}" opacity=".55"/></svg>`;
-    el.innerHTML = s;
-  }
-  $$(".art").forEach(art);
-
   /* ---------- Contact form (opens email client — connect a backend/form service to send directly) ---------- */
   const form = $("#contact-form"), note = $("#form-note");
   form.addEventListener("submit", e => {
