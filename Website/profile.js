@@ -11,7 +11,7 @@
 
   /* ---------- Arabic edition (from the official Arabic company profile) ---------- */
   const AR = {
-    brand: "بيت الليوان", navSub: "الملف التعريفي 2026", langBtn: "EN", pdf: "PDF",
+    ctLand: "الهاتف الثابت", brand: "بيت الليوان", navSub: "الملف التعريفي 2026", langBtn: "EN", pdf: "PDF",
     nAbout: "من نحن", nServices: "خدماتنا", nMethod: "المنهجية", nTeam: "القيادة", nCompliance: "الامتثال", nContact: "تواصل معنا",
     cvEyebrow: "الملف التعريفي · 2026", cvTag: "إدارة وتشغيل المرافق والمقاولات التشغيلية المتكاملة",
     cvTitle1: "شركة بيت الليوان", cvTitle2: "للمقاولات",

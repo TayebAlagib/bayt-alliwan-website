@@ -11,7 +11,7 @@
 
   /* ---------- i18n ---------- */
   const AR = {
-    brand: "بيت الليوان", brandSub: "للمقاولات", brandSubFull: "شركة بيت الليوان للمقاولات", langBtn: "EN",
+    ctLand: "هاتف ثابت", brand: "بيت الليوان", brandSub: "للمقاولات", brandSubFull: "شركة بيت الليوان للمقاولات", langBtn: "EN",
     navServices: "خدماتنا", navSectors: "القطاعات", navAbout: "من نحن", navProcess: "آلية العمل", navContact: "تواصل معنا", navProfile: "الملف التعريفي", ctaProfile: "الملف التعريفي",
     heroEyebrow: "إدارة وتشغيل المرافق المتكاملة · منذ 2000م",
     heroTitle1: "منشآت تعمل", heroTitle2: "على مدار الساعة.",

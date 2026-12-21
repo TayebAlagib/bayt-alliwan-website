@@ -284,3 +284,4 @@ a.cpf-item:hover { transform: translateY(-3px); }
   .cover-card { color: #222; }
   .section { padding-block: 28px !important; break-inside: avoid-page; }
 }
+.cpf-grid > .cpf-item:last-child { grid-column: 1 / -1; }
