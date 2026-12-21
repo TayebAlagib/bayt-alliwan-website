@@ -12,7 +12,7 @@
   /* ---------- i18n ---------- */
   const AR = {
     brand: "بيت الليوان", brandSub: "للمقاولات", brandSubFull: "شركة بيت الليوان للمقاولات", langBtn: "EN",
-    navServices: "خدماتنا", navProjects: "مشاريعنا", navAbout: "من نحن", navProcess: "آلية العمل", navContact: "تواصل معنا",
+    navServices: "خدماتنا", navProjects: "مشاريعنا", navAbout: "من نحن", navProcess: "آلية العمل", navContact: "تواصل معنا", navProfile: "الملف التعريفي", ctaProfile: "الملف التعريفي",
     ctaQuote: "اطلب عرض سعر",
     heroEyebrow: "مقاولات عامة · تصميم وتنفيذ",
     heroTitle1: "نبني مساحات", heroTitle2: "تدوم طويلاً.",
