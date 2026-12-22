@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الهيكل التنظيمي 2026</title>
+<style>
+  :root {
+    --teal: #0f7f8c;
+    --teal-dark: #0a5c66;
+    --teal-line: #5bbcc5;
+    --green: #7cb342;
+    --green-soft: #e7f3dc;
+    --ink: #1d2a33;
+    --ink-2: #5b6770;
+    --dark: #3b434b;
+    --paper: #ffffff;
+    --bg-1: #eef8f9;
+    --bg-2: #f6fbea;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+    color: var(--ink);
+    background: linear-gradient(135deg, var(--bg-1) 0%, #fbfdf7 55%, var(--bg-2) 100%);
+    min-height: 100vh;
+    padding: clamp(24px, 5vw, 64px) clamp(16px, 4vw, 48px);
+  }
+  .wrap { max-width: 1200px; margin: 0 auto; }
+
+  /* Header */
+  .head {
+    display: grid;
+    grid-template-columns: 1fr 1.3fr;
+    gap: 24px;
+    align-items: end;
+    margin-bottom: 40px;
+  }
+  .eyebrow {
+    display: inline-flex; align-items: center; gap: 10px;
+    color: var(--teal); font-weight: 700; font-size: .95rem;
+  }
+  .eyebrow::after { content: ""; width: 36px; height: 2px; background: var(--green); }
+  h1 { margin: 10px 0 0; font-size: clamp(1.8rem, 3.4vw, 2.6rem); font-weight: 800; }
+  .lead { margin: 0; color: var(--ink-2); line-height: 1.9; font-size: 1rem; }
+
+  /* Tree */
+  .tree { position: relative; }
+  .top {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr 1fr;
+    gap: 18px;
+    align-items: center;
+  }
+  .drop {
+    width: 2px; height: 32px; margin: 0 auto;
+    background: var(--teal-line);
+  }
+  .branches {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: clamp(18px, 3vw, 40px);
+    position: relative;
+  }
+  .branches::before {
+    content: ""; position: absolute; top: 0; left: 25%; right: 25%;
+    height: 2px; background: var(--teal-line);
+  }
+  .branch { position: relative; padding-top: 32px; }
+  .branch::before {
+    content: ""; position: absolute; top: 0; left: 50%;
+    width: 2px; height: 32px; background: var(--teal-line);
+    transform: translateX(50%);
+  }
+
+  /* Nodes */
+  .node {
+    position: relative;
+    border-radius: 16px;
+    padding: 16px 18px;
+    text-align: center;
+    border: 1px solid #cfe6e8;
+    background: var(--paper);
+    box-shadow: 0 6px 18px rgba(15, 80, 90, .06);
+  }
+  .node b { display: block; font-size: 1rem; font-weight: 800; line-height: 1.5; }
+  .node small { display: block; margin-top: 4px; color: var(--ink-2); font-size: .8rem; line-height: 1.6; }
+
+  .node.ceo {
+    background: linear-gradient(135deg, var(--dark), #2a3138);
+    color: #fff; border: 0;
+    padding: 22px 18px;
+    box-shadow: 0 14px 30px rgba(29, 42, 51, .25);
+  }
+  .node.ceo b { font-size: 1.2rem; }
+
+  .node.staff {
+    background: transparent;
+    border: 1.5px dashed #9fcfd4;
+    box-shadow: none;
+  }
+  .node.staff small { color: var(--ink-2); }
+
+  .node.lead {
+    max-width: 330px; margin: 0 auto;
+    background: linear-gradient(135deg, var(--teal), var(--teal-dark));
+    color: #fff; border: 0;
+    padding: 20px 18px;
+    box-shadow: 0 12px 26px rgba(10, 92, 102, .25);
+  }
+  .node.lead b { font-size: 1.08rem; }
+  .node.lead::after {
+    content: ""; position: absolute; bottom: -32px; left: 50%;
+    width: 2px; height: 32px; background: var(--teal-line);
+    transform: translateX(50%);
+  }
+
+  .leaves {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin-top: 32px;
+    position: relative;
+  }
+  .leaves::before {
+    content: ""; position: absolute; top: -32px; left: 12.5%; right: 12.5%;
+    height: 2px; background: var(--teal-line);
+  }
+  .leaf { padding-top: 0; }
+  .leaf::before {
+    content: ""; position: absolute; top: -32px; left: 50%;
+    width: 2px; height: 32px; background: var(--teal-line);
+    transform: translateX(50%);
+  }
+  .leaf.node {
+    background: var(--green-soft);
+    border: 1px solid #c4e2a4;
+    min-height: 118px;
+    display: flex; flex-direction: column; justify-content: center;
+    box-shadow: none;
+  }
+  .leaf.node b { font-size: .95rem; }
+
+  .field {
+    margin-top: 32px;
+    position: relative;
+    display: flex; flex-direction: column; align-items: center; gap: 4px;
+    padding: 16px 18px;
+    border-radius: 16px;
+    border: 1.5px dashed #a9d68a;
+    background: rgba(255, 255, 255, .6);
+    text-align: center;
+  }
+  .field::before {
+    content: ""; position: absolute; top: -32px; left: 50%;
+    width: 2px; height: 32px; background: var(--teal-line);
+    transform: translateX(50%);
+  }
+  .field b { font-size: 1rem; font-weight: 800; }
+  .field span { color: var(--ink-2); font-size: .85rem; }
+
+  /* Legend and footer */
+  .legend {
+    display: flex; flex-wrap: wrap; gap: 18px;
+    margin-top: 36px; color: var(--ink-2); font-size: .85rem;
+  }
+  .legend i {
+    display: inline-block; width: 26px; height: 14px; border-radius: 6px;
+    vertical-align: middle; margin-inline-end: 6px;
+  }
+  .lg-solid { background: linear-gradient(135deg, var(--teal), var(--teal-dark)); }
+  .lg-dash { border: 1.5px dashed #9fcfd4; }
+  .lg-leaf { background: var(--green-soft); border: 1px solid #c4e2a4; }
+  .lg-ceo { background: var(--dark); }
+
+  /* Responsive: stack the tree on narrow screens */
+  @media (max-width: 900px) {
+    .head { grid-template-columns: 1fr; }
+    .top { grid-template-columns: 1fr; }
+    .top .drop, .drop { display: none; }
+    .top > .node { margin: 0; }
+    .top > .ceo { order: -1; }
+    .branches { grid-template-columns: 1fr; gap: 28px; margin-top: 28px; }
+    .branches::before, .branch::before, .node.lead::after, .leaves::before, .leaf::before, .field::before { display: none; }
+    .branch { padding-top: 0; }
+    .leaves { grid-template-columns: 1fr 1fr; margin-top: 16px; }
+    .field { margin-top: 16px; }
+  }
+  @media (max-width: 520px) {
+    .leaves { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+  <main class="wrap">
+    <header class="head">
+      <div>
+        <span class="eyebrow">الهيكل التنظيمي · 2026</span>
+        <h1>الهيكل التنظيمي للشركة</h1>
+      </div>
+      <p class="lead">
+        هيكل تنظيمي يوازن بين سرعة الاستجابة الميدانية وضبط الحوكمة الإدارية والمالية، بفصل واضح بين إدارة العمليات لخطوط الخدمة الأربعة والإدارات المساندة، مع وحدات متخصصة للجودة والمنافسات والعقود.
+      </p>
+    </header>
+
+    <section class="tree" aria-label="الهيكل التنظيمي">
+      <div class="top">
+        <div class="node staff">
+          <b>QHSE</b>
+          <small>الجودة والصحة والسلامة والبيئة</small>
+        </div>
+        <div class="node ceo">
+          <b>الرئيس التنفيذي</b>
+        </div>
+        <div class="node staff">
+          <b>المنافسات والعقود</b>
+          <small>منصة اعتماد</small>
+        </div>
+      </div>
+
+      <div class="drop"></div>
+
+      <div class="branches">
+        <!-- Operations (first in RTL order = right side) -->
+        <div class="branch">
+          <div class="node lead">
+            <b>مدير المشاريع</b>
+          </div>
+          <div class="leaves">
+            <div class="node leaf">
+              <b>صيانة وتشغيل المباني</b>
+              <small>الصيانة والتشغيل</small>
+            </div>
+            <div class="node leaf">
+              <b>النظافة</b>
+              <small>وخدمات الضيافة</small>
+            </div>
+            <div class="node leaf">
+              <b>الزراعة</b>
+              <small>والتشجير</small>
+            </div>
+            <div class="node leaf">
+              <b>مكافحة الآفات</b>
+              <small>برامج متكاملة (IPM)</small>
+            </div>
+          </div>
+          <div class="field">
+            <b>الفرق الميدانية بالمواقع</b>
+            <span>مدير مشروع · مهندسون · مشرفو سلامة · فنيون · أسطول الخدمة</span>
+          </div>
+        </div>
+
+        <!-- Administration & Services -->
+        <div class="branch">
+          <div class="node lead">
+            <b>مدير الإدارة والخدمات</b>
+          </div>
+          <div class="leaves">
+            <div class="node leaf">
+              <b>المالية</b>
+              <small>والمحاسبة</small>
+            </div>
+            <div class="node leaf">
+              <b>الموارد البشرية</b>
+              <small>والتوطين</small>
+            </div>
+            <div class="node leaf">
+              <b>المشتريات</b>
+              <small>وسلاسل الإمداد</small>
+            </div>
+            <div class="node leaf">
+              <b>المواصلات</b>
+              <small>والسكنات</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="legend">
+      <span><i class="lg-ceo"></i>الإدارة التنفيذية</span>
+      <span><i class="lg-solid"></i>مدراء الإدارات</span>
+      <span><i class="lg-leaf"></i>الأقسام والوحدات</span>
+      <span><i class="lg-dash"></i>وحدات مساندة / متخصصة</span>
+    </div>
+  </main>
+</body>
+</html>
